@@ -1,9 +1,9 @@
 {
-  "scan_date": "2026-11-30",
+  "scan_date": "2026-12-01",
   "alerted": [],
   "stocks": {
     "ABFRL": {
-      "avg_volume": 7445685,
+      "avg_volume": 8288442,
       "gaps": [
         {
           "gap_date": "2025-05-22",
@@ -20,16 +20,10 @@
           "gap_size_pct": 1.32
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 40.099998474121094,
-        "low": 37.63999938964844,
-        "close": 39.43,
-        "volume": 19484061
-      }
+      "latest_candle": null
     },
     "AGL": {
-      "avg_volume": 10995152,
+      "avg_volume": 11096637,
       "gaps": [
         {
           "gap_date": "2026-07-06",
@@ -60,16 +54,10 @@
           "gap_size_pct": 4.96
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 12.899999618530273,
-        "low": 12.25,
-        "close": 12.49,
-        "volume": 3014766
-      }
+      "latest_candle": null
     },
     "AHCL": {
-      "avg_volume": 3749782,
+      "avg_volume": 3630774,
       "gaps": [
         {
           "gap_date": "2026-10-01",
@@ -79,16 +67,10 @@
           "gap_size_pct": 4.97
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 25.25,
-        "low": 24.459999084472656,
-        "close": 24.95,
-        "volume": 1777938
-      }
+      "latest_candle": null
     },
     "AHLUCONT": {
-      "avg_volume": 162977,
+      "avg_volume": 198250,
       "gaps": [
         {
           "gap_date": "2026-08-17",
@@ -98,16 +80,10 @@
           "gap_size_pct": 1.25
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 549.75,
-        "low": 512.0,
-        "close": 540.45,
-        "volume": 731402
-      }
+      "latest_candle": null
     },
     "AIIL": {
-      "avg_volume": 172754,
+      "avg_volume": 174583,
       "gaps": [
         {
           "gap_date": "2026-01-16",
@@ -117,16 +93,10 @@
           "gap_size_pct": 1.17
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 568.0,
-        "low": 556.1500244140625,
-        "close": 563.4,
-        "volume": 94302
-      }
+      "latest_candle": null
     },
     "AMBUJACEM": {
-      "avg_volume": 4082011,
+      "avg_volume": 3644559,
       "gaps": [
         {
           "gap_date": "2026-03-02",
@@ -136,16 +106,10 @@
           "gap_size_pct": 1.12
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 393.6499938964844,
-        "low": 387.25,
-        "close": 393.0,
-        "volume": 3542492
-      }
+      "latest_candle": null
     },
     "APLAPOLLO": {
-      "avg_volume": 5289146,
+      "avg_volume": 5889100,
       "gaps": [
         {
           "gap_date": "2026-11-23",
@@ -153,25 +117,12 @@
           "gap_bottom": 2006.4,
           "gap_candle_high": 2006.4,
           "gap_size_pct": 1.54
-        },
-        {
-          "gap_date": "2026-11-25",
-          "gap_top": 1650.0,
-          "gap_bottom": 1549.0,
-          "gap_candle_high": 1549.0,
-          "gap_size_pct": 6.12
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1603.800048828125,
-        "low": 1539.5,
-        "close": 1603.8,
-        "volume": 13209498
-      }
+      "latest_candle": null
     },
     "ARMANFIN": {
-      "avg_volume": 46720,
+      "avg_volume": 43677,
       "gaps": [
         {
           "gap_date": "2026-09-28",
@@ -181,16 +132,10 @@
           "gap_size_pct": 1.71
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1583.0,
-        "low": 1542.300048828125,
-        "close": 1569.8,
-        "volume": 19142
-      }
+      "latest_candle": null
     },
     "ASALCBR": {
-      "avg_volume": 45323,
+      "avg_volume": 47013,
       "gaps": [
         {
           "gap_date": "2025-11-10",
@@ -200,16 +145,10 @@
           "gap_size_pct": 6.52
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 525.75,
-        "low": 508.3999938964844,
-        "close": 510.15,
-        "volume": 51651
-      }
+      "latest_candle": null
     },
     "ASHAPURMIN": {
-      "avg_volume": 408322,
+      "avg_volume": 469884,
       "gaps": [
         {
           "gap_date": "2026-08-10",
@@ -219,16 +158,10 @@
           "gap_size_pct": 5.77
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 429.6000061035156,
-        "low": 398.3500061035156,
-        "close": 418.0,
-        "volume": 1409374
-      }
+      "latest_candle": null
     },
     "ASHOKA": {
-      "avg_volume": 6695460,
+      "avg_volume": 6710249,
       "gaps": [
         {
           "gap_date": "2025-11-17",
@@ -238,16 +171,10 @@
           "gap_size_pct": 2.41
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 116.88999938964844,
-        "low": 112.31999969482422,
-        "close": 115.34,
-        "volume": 844587
-      }
+      "latest_candle": null
     },
     "ASTRAL": {
-      "avg_volume": 634035,
+      "avg_volume": 644326,
       "gaps": [
         {
           "gap_date": "2026-11-06",
@@ -257,16 +184,10 @@
           "gap_size_pct": 1.02
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1280.800048828125,
-        "low": 1262.699951171875,
-        "close": 1278.4,
-        "volume": 404605
-      }
+      "latest_candle": null
     },
     "AURIONPRO": {
-      "avg_volume": 203248,
+      "avg_volume": 152728,
       "gaps": [
         {
           "gap_date": "2026-07-28",
@@ -276,16 +197,10 @@
           "gap_size_pct": 2.33
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 573.0,
-        "low": 559.0499877929688,
-        "close": 561.5,
-        "volume": 45556
-      }
+      "latest_candle": null
     },
     "AWL": {
-      "avg_volume": 1806744,
+      "avg_volume": 1773264,
       "gaps": [
         {
           "gap_date": "2025-01-10",
@@ -295,16 +210,10 @@
           "gap_size_pct": 5.75
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 172.0399932861328,
-        "low": 168.72999572753906,
-        "close": 170.61,
-        "volume": 1830850
-      }
+      "latest_candle": null
     },
     "BAJAJHCARE": {
-      "avg_volume": 140610,
+      "avg_volume": 141209,
       "gaps": [
         {
           "gap_date": "2025-05-27",
@@ -314,16 +223,10 @@
           "gap_size_pct": 3.07
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 356.0,
-        "low": 344.0,
-        "close": 347.85,
-        "volume": 100407
-      }
+      "latest_candle": null
     },
     "BAJAJHFL": {
-      "avg_volume": 2840199,
+      "avg_volume": 2839453,
       "gaps": [
         {
           "gap_date": "2025-12-02",
@@ -333,16 +236,10 @@
           "gap_size_pct": 4.86
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 80.45999908447266,
-        "low": 79.86000061035156,
-        "close": 80.06,
-        "volume": 1729537
-      }
+      "latest_candle": null
     },
     "BAJAJHIND": {
-      "avg_volume": 10648374,
+      "avg_volume": 10583464,
       "gaps": [
         {
           "gap_date": "2026-10-19",
@@ -352,16 +249,10 @@
           "gap_size_pct": 1.13
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 17.829999923706055,
-        "low": 17.079999923706055,
-        "close": 17.29,
-        "volume": 8387224
-      }
+      "latest_candle": null
     },
     "BALUFORGE": {
-      "avg_volume": 972862,
+      "avg_volume": 969467,
       "gaps": [
         {
           "gap_date": "2025-06-13",
@@ -371,16 +262,10 @@
           "gap_size_pct": 4.11
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 540.0,
-        "low": 525.5499877929688,
-        "close": 532.3,
-        "volume": 679660
-      }
+      "latest_candle": null
     },
     "BANSALWIRE": {
-      "avg_volume": 596924,
+      "avg_volume": 612168,
       "gaps": [
         {
           "gap_date": "2026-10-06",
@@ -390,16 +275,10 @@
           "gap_size_pct": 79.12
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 55.5,
-        "low": 53.33000183105469,
-        "close": 53.73,
-        "volume": 515231
-      }
+      "latest_candle": null
     },
     "BATAINDIA": {
-      "avg_volume": 133079,
+      "avg_volume": 136776,
       "gaps": [
         {
           "gap_date": "2025-10-28",
@@ -409,16 +288,10 @@
           "gap_size_pct": 1.81
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 626.2000122070312,
-        "low": 622.7000122070312,
-        "close": 624.05,
-        "volume": 152259
-      }
+      "latest_candle": null
     },
     "BCG": {
-      "avg_volume": 5170009,
+      "avg_volume": 5206027,
       "gaps": [
         {
           "gap_date": "2025-07-15",
@@ -442,16 +315,10 @@
           "gap_size_pct": 5.03
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 8.8100004196167,
-        "low": 8.460000038146973,
-        "close": 8.68,
-        "volume": 4084830
-      }
+      "latest_candle": null
     },
     "BLIL": {
-      "avg_volume": 78200,
+      "avg_volume": 80583,
       "gaps": [
         {
           "gap_date": "2026-09-11",
@@ -461,16 +328,10 @@
           "gap_size_pct": 1.63
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 66.22000122070312,
-        "low": 64.52999877929688,
-        "close": 64.77,
-        "volume": 87442
-      }
+      "latest_candle": null
     },
     "BLUEJET": {
-      "avg_volume": 977108,
+      "avg_volume": 976136,
       "gaps": [
         {
           "gap_date": "2025-07-23",
@@ -480,16 +341,10 @@
           "gap_size_pct": 2.73
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 522.9000244140625,
-        "low": 507.0,
-        "close": 510.55,
-        "volume": 174701
-      }
+      "latest_candle": null
     },
     "BNAGROCHEM": {
-      "avg_volume": 199917,
+      "avg_volume": 209377,
       "gaps": [
         {
           "gap_date": "2026-11-18",
@@ -525,25 +380,12 @@
           "gap_bottom": 12.25,
           "gap_candle_high": 12.25,
           "gap_size_pct": 2.55
-        },
-        {
-          "gap_date": "2026-11-27",
-          "gap_top": 11.95,
-          "gap_bottom": 11.4,
-          "gap_candle_high": 11.4,
-          "gap_size_pct": 4.6
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 11.920000076293945,
-        "low": 10.800000190734863,
-        "close": 11.92,
-        "volume": 198679
-      }
+      "latest_candle": null
     },
     "BPCL": {
-      "avg_volume": 5242999,
+      "avg_volume": 5769588,
       "gaps": [
         {
           "gap_date": "2026-03-02",
@@ -553,16 +395,10 @@
           "gap_size_pct": 1.45
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 312.5,
-        "low": 301.54998779296875,
-        "close": 311.5,
-        "volume": 13311977
-      }
+      "latest_candle": null
     },
     "BSOFT": {
-      "avg_volume": 5406584,
+      "avg_volume": 2302675,
       "gaps": [
         {
           "gap_date": "2026-02-13",
@@ -572,16 +408,10 @@
           "gap_size_pct": 3.26
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 301.8500061035156,
-        "low": 296.0,
-        "close": 296.65,
-        "volume": 1314727
-      }
+      "latest_candle": null
     },
     "CAMLINFINE": {
-      "avg_volume": 1007409,
+      "avg_volume": 995377,
       "gaps": [
         {
           "gap_date": "2026-02-16",
@@ -605,16 +435,10 @@
           "gap_size_pct": 2.49
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 73.26000213623047,
-        "low": 71.75,
-        "close": 72.05,
-        "volume": 256897
-      }
+      "latest_candle": null
     },
     "CCAVENUE": {
-      "avg_volume": 1531302,
+      "avg_volume": 1707020,
       "gaps": [
         {
           "gap_date": "2026-10-19",
@@ -624,16 +448,10 @@
           "gap_size_pct": 1.92
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 122.98999786376953,
-        "low": 115.0,
-        "close": 119.3,
-        "volume": 5376881
-      }
+      "latest_candle": null
     },
     "CCL": {
-      "avg_volume": 216591,
+      "avg_volume": 218593,
       "gaps": [
         {
           "gap_date": "2026-10-16",
@@ -643,16 +461,10 @@
           "gap_size_pct": 2.19
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 929.2000122070312,
-        "low": 911.5499877929688,
-        "close": 918.9,
-        "volume": 223617
-      }
+      "latest_candle": null
     },
     "CELLO": {
-      "avg_volume": 262012,
+      "avg_volume": 264336,
       "gaps": [
         {
           "gap_date": "2026-02-16",
@@ -662,16 +474,10 @@
           "gap_size_pct": 1.43
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 387.6000061035156,
-        "low": 378.0,
-        "close": 379.8,
-        "volume": 300423
-      }
+      "latest_candle": null
     },
     "CEMPRO": {
-      "avg_volume": 425076,
+      "avg_volume": 411188,
       "gaps": [
         {
           "gap_date": "2026-07-24",
@@ -681,16 +487,10 @@
           "gap_size_pct": 3.24
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1434.0999755859375,
-        "low": 1310.0999755859375,
-        "close": 1321.3,
-        "volume": 477258
-      }
+      "latest_candle": null
     },
     "CENTRALBK": {
-      "avg_volume": 10744354,
+      "avg_volume": 11132598,
       "gaps": [
         {
           "gap_date": "2026-03-02",
@@ -700,16 +500,10 @@
           "gap_size_pct": 1.88
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 33.9900016784668,
-        "low": 33.08000183105469,
-        "close": 33.69,
-        "volume": 11978529
-      }
+      "latest_candle": null
     },
     "CLEAN": {
-      "avg_volume": 242802,
+      "avg_volume": 250993,
       "gaps": [
         {
           "gap_date": "2025-07-18",
@@ -719,16 +513,10 @@
           "gap_size_pct": 2.6
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 691.8499755859375,
-        "low": 665.0,
-        "close": 670.75,
-        "volume": 231847
-      }
+      "latest_candle": null
     },
     "CLSEL": {
-      "avg_volume": 115907,
+      "avg_volume": 118204,
       "gaps": [
         {
           "gap_date": "2026-11-26",
@@ -738,16 +526,10 @@
           "gap_size_pct": 2.24
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 269.3999938964844,
-        "low": 262.8500061035156,
-        "close": 263.9,
-        "volume": 56326
-      }
+      "latest_candle": null
     },
     "COCKERILL": {
-      "avg_volume": 2724,
+      "avg_volume": 2736,
       "gaps": [
         {
           "gap_date": "2026-08-14",
@@ -757,16 +539,10 @@
           "gap_size_pct": 6.89
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 6956.0,
-        "low": 6803.0,
-        "close": 6906.0,
-        "volume": 1827
-      }
+      "latest_candle": null
     },
     "COHANCE": {
-      "avg_volume": 1392762,
+      "avg_volume": 1345287,
       "gaps": [
         {
           "gap_date": "2025-10-29",
@@ -783,16 +559,10 @@
           "gap_size_pct": 1.53
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 500.79998779296875,
-        "low": 488.8999938964844,
-        "close": 492.55,
-        "volume": 544514
-      }
+      "latest_candle": null
     },
     "COLPAL": {
-      "avg_volume": 426828,
+      "avg_volume": 458127,
       "gaps": [
         {
           "gap_date": "2025-05-22",
@@ -802,16 +572,10 @@
           "gap_size_pct": 1.23
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1819.300048828125,
-        "low": 1782.9000244140625,
-        "close": 1819.3,
-        "volume": 1138624
-      }
+      "latest_candle": null
     },
     "CYIENT": {
-      "avg_volume": 418177,
+      "avg_volume": 428852,
       "gaps": [
         {
           "gap_date": "2025-01-24",
@@ -821,16 +585,10 @@
           "gap_size_pct": 4.3
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1214.5,
-        "low": 1163.0,
-        "close": 1208.8,
-        "volume": 590702
-      }
+      "latest_candle": null
     },
     "CYIENTDLM": {
-      "avg_volume": 248666,
+      "avg_volume": 241444,
       "gaps": [
         {
           "gap_date": "2026-10-16",
@@ -840,16 +598,10 @@
           "gap_size_pct": 5.03
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 834.7000122070312,
-        "low": 790.0,
-        "close": 818.0,
-        "volume": 208398
-      }
+      "latest_candle": null
     },
     "DBREALTY": {
-      "avg_volume": 845503,
+      "avg_volume": 853615,
       "gaps": [
         {
           "gap_date": "2025-07-18",
@@ -859,16 +611,10 @@
           "gap_size_pct": 9.75
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 85.76000213623047,
-        "low": 82.62000274658203,
-        "close": 83.06,
-        "volume": 1000384
-      }
+      "latest_candle": null
     },
     "DCAL": {
-      "avg_volume": 619932,
+      "avg_volume": 680205,
       "gaps": [
         {
           "gap_date": "2026-11-16",
@@ -878,16 +624,10 @@
           "gap_size_pct": 6.77
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 113.66000366210938,
-        "low": 102.30000305175781,
-        "close": 104.55,
-        "volume": 1317065
-      }
+      "latest_candle": null
     },
     "DEN": {
-      "avg_volume": 265156,
+      "avg_volume": 261844,
       "gaps": [
         {
           "gap_date": "2026-07-15",
@@ -897,16 +637,10 @@
           "gap_size_pct": 1.5
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 24.950000762939453,
-        "low": 24.530000686645508,
-        "close": 24.69,
-        "volume": 126510
-      }
+      "latest_candle": null
     },
     "E2E": {
-      "avg_volume": 1747759,
+      "avg_volume": 1782083,
       "gaps": [
         {
           "gap_date": "2026-10-21",
@@ -923,16 +657,10 @@
           "gap_size_pct": 5.0
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 523.6500244140625,
-        "low": 510.0,
-        "close": 523.65,
-        "volume": 2093807
-      }
+      "latest_candle": null
     },
     "EBGNG": {
-      "avg_volume": 1295148,
+      "avg_volume": 1288384,
       "gaps": [
         {
           "gap_date": "2026-11-06",
@@ -942,16 +670,10 @@
           "gap_size_pct": 2.92
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 538.25,
-        "low": 523.0,
-        "close": 531.4,
-        "volume": 423868
-      }
+      "latest_candle": null
     },
     "ECLERX": {
-      "avg_volume": 327096,
+      "avg_volume": 273727,
       "gaps": [
         {
           "gap_date": "2026-10-29",
@@ -961,16 +683,10 @@
           "gap_size_pct": 1.02
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1560.0,
-        "low": 1495.0,
-        "close": 1502.8,
-        "volume": 163765
-      }
+      "latest_candle": null
     },
     "EKC": {
-      "avg_volume": 147243,
+      "avg_volume": 145573,
       "gaps": [
         {
           "gap_date": "2025-11-17",
@@ -980,16 +696,10 @@
           "gap_size_pct": 2.49
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 101.48999786376953,
-        "low": 99.1500015258789,
-        "close": 100.17,
-        "volume": 74711
-      }
+      "latest_candle": null
     },
     "EMUDHRA": {
-      "avg_volume": 244247,
+      "avg_volume": 232670,
       "gaps": [
         {
           "gap_date": "2026-10-21",
@@ -1006,16 +716,10 @@
           "gap_size_pct": 6.27
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 354.54998779296875,
-        "low": 346.0,
-        "close": 348.25,
-        "volume": 165584
-      }
+      "latest_candle": null
     },
     "EPACK": {
-      "avg_volume": 722188,
+      "avg_volume": 733010,
       "gaps": [
         {
           "gap_date": "2025-01-10",
@@ -1032,16 +736,10 @@
           "gap_size_pct": 1.52
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 146.97999572753906,
-        "low": 141.02999877929688,
-        "close": 142.32,
-        "volume": 610171
-      }
+      "latest_candle": null
     },
     "ESDS": {
-      "avg_volume": 760399,
+      "avg_volume": 703785,
       "gaps": [
         {
           "gap_date": "2026-10-16",
@@ -1058,16 +756,10 @@
           "gap_size_pct": 2.29
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1153.199951171875,
-        "low": 1115.800048828125,
-        "close": 1136.0,
-        "volume": 449656
-      }
+      "latest_candle": null
     },
     "EXICOM": {
-      "avg_volume": 496375,
+      "avg_volume": 488022,
       "gaps": [
         {
           "gap_date": "2025-02-06",
@@ -1077,16 +769,10 @@
           "gap_size_pct": 3.72
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 128.4199981689453,
-        "low": 125.19999694824219,
-        "close": 126.16,
-        "volume": 314567
-      }
+      "latest_candle": null
     },
     "FCL": {
-      "avg_volume": 12143927,
+      "avg_volume": 18357478,
       "gaps": [
         {
           "gap_date": "2026-11-16",
@@ -1096,16 +782,10 @@
           "gap_size_pct": 1.42
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 49.0,
-        "low": 42.84000015258789,
-        "close": 47.89,
-        "volume": 135448155
-      }
+      "latest_candle": null
     },
     "FDC": {
-      "avg_volume": 201009,
+      "avg_volume": 168905,
       "gaps": [
         {
           "gap_date": "2026-11-13",
@@ -1115,16 +795,10 @@
           "gap_size_pct": 1.75
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 371.6000061035156,
-        "low": 364.5,
-        "close": 365.75,
-        "volume": 32120
-      }
+      "latest_candle": null
     },
     "FIEMIND": {
-      "avg_volume": 129219,
+      "avg_volume": 127111,
       "gaps": [
         {
           "gap_date": "2026-08-13",
@@ -1134,16 +808,10 @@
           "gap_size_pct": 3.52
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 2114.0,
-        "low": 2083.0,
-        "close": 2094.5,
-        "volume": 52461
-      }
+      "latest_candle": null
     },
     "FISCHER": {
-      "avg_volume": 6182973,
+      "avg_volume": 6388826,
       "gaps": [
         {
           "gap_date": "2025-11-14",
@@ -1160,16 +828,10 @@
           "gap_size_pct": 10.01
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 27.190000534057617,
-        "low": 25.25,
-        "close": 26.01,
-        "volume": 7398087
-      }
+      "latest_candle": null
     },
     "FMGOETZE": {
-      "avg_volume": 90687,
+      "avg_volume": 87077,
       "gaps": [
         {
           "gap_date": "2026-09-07",
@@ -1179,16 +841,10 @@
           "gap_size_pct": 1.12
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 435.20001220703125,
-        "low": 423.20001220703125,
-        "close": 428.65,
-        "volume": 61507
-      }
+      "latest_candle": null
     },
     "GENUSPOWER": {
-      "avg_volume": 749632,
+      "avg_volume": 754037,
       "gaps": [
         {
           "gap_date": "2026-11-16",
@@ -1198,16 +854,10 @@
           "gap_size_pct": 1.21
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 264.5,
-        "low": 252.14999389648438,
-        "close": 255.1,
-        "volume": 1090685
-      }
+      "latest_candle": null
     },
     "GNFC": {
-      "avg_volume": 493668,
+      "avg_volume": 505190,
       "gaps": [
         {
           "gap_date": "2026-11-03",
@@ -1217,16 +867,10 @@
           "gap_size_pct": 1.65
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 457.5,
-        "low": 445.04998779296875,
-        "close": 448.25,
-        "volume": 510721
-      }
+      "latest_candle": null
     },
     "GOPAL": {
-      "avg_volume": 168564,
+      "avg_volume": 173434,
       "gaps": [
         {
           "gap_date": "2024-12-12",
@@ -1236,16 +880,10 @@
           "gap_size_pct": 2.69
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 278.0,
-        "low": 270.8999938964844,
-        "close": 271.93,
-        "volume": 169812
-      }
+      "latest_candle": null
     },
     "GSPLTRANS": {
-      "avg_volume": 1749265,
+      "avg_volume": 1927247,
       "gaps": [
         {
           "gap_date": "2026-10-01",
@@ -1262,16 +900,10 @@
           "gap_size_pct": 1.6
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 112.30000305175781,
-        "low": 102.0,
-        "close": 110.77,
-        "volume": 4552317
-      }
+      "latest_candle": null
     },
     "GVPIL": {
-      "avg_volume": 171221,
+      "avg_volume": 170447,
       "gaps": [
         {
           "gap_date": "2026-08-17",
@@ -1288,16 +920,10 @@
           "gap_size_pct": 1.34
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 574.4000244140625,
-        "low": 554.5999755859375,
-        "close": 569.55,
-        "volume": 90156
-      }
+      "latest_candle": null
     },
     "HBLENGINE": {
-      "avg_volume": 967146,
+      "avg_volume": 994981,
       "gaps": [
         {
           "gap_date": "2025-11-19",
@@ -1307,16 +933,10 @@
           "gap_size_pct": 1.71
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 771.7999877929688,
-        "low": 726.3499755859375,
-        "close": 738.25,
-        "volume": 1330393
-      }
+      "latest_candle": null
     },
     "HCC": {
-      "avg_volume": 15440453,
+      "avg_volume": 18933640,
       "gaps": [
         {
           "gap_date": "2025-06-13",
@@ -1326,16 +946,10 @@
           "gap_size_pct": 2.36
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 16.010000228881836,
-        "low": 15.399999618530273,
-        "close": 15.7,
-        "volume": 81323809
-      }
+      "latest_candle": null
     },
     "HCLTECH": {
-      "avg_volume": 3125080,
+      "avg_volume": 3294771,
       "gaps": [
         {
           "gap_date": "2025-01-14",
@@ -1352,16 +966,10 @@
           "gap_size_pct": 2.61
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1450.699951171875,
-        "low": 1408.0999755859375,
-        "close": 1434.8,
-        "volume": 6485699
-      }
+      "latest_candle": null
     },
     "HEMIPROP": {
-      "avg_volume": 288606,
+      "avg_volume": 242936,
       "gaps": [
         {
           "gap_date": "2025-10-06",
@@ -1371,16 +979,10 @@
           "gap_size_pct": 8.38
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 108.75,
-        "low": 106.98999786376953,
-        "close": 107.24,
-        "volume": 126720
-      }
+      "latest_candle": null
     },
     "HEROMOTORS": {
-      "avg_volume": 6779450,
+      "avg_volume": 6646354,
       "gaps": [
         {
           "gap_date": "2026-10-21",
@@ -1390,16 +992,10 @@
           "gap_size_pct": 1.72
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 118.04000091552734,
-        "low": 112.80000305175781,
-        "close": 115.19,
-        "volume": 6151911
-      }
+      "latest_candle": null
     },
     "HEXT": {
-      "avg_volume": 562356,
+      "avg_volume": 538446,
       "gaps": [
         {
           "gap_date": "2026-02-05",
@@ -1409,16 +1005,10 @@
           "gap_size_pct": 2.0
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 500.0,
-        "low": 479.5,
-        "close": 481.15,
-        "volume": 396615
-      }
+      "latest_candle": null
     },
     "HIKAL": {
-      "avg_volume": 551613,
+      "avg_volume": 558871,
       "gaps": [
         {
           "gap_date": "2025-05-26",
@@ -1428,16 +1018,10 @@
           "gap_size_pct": 1.08
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 233.77999877929688,
-        "low": 220.4499969482422,
-        "close": 221.66,
-        "volume": 292312
-      }
+      "latest_candle": null
     },
     "HIRECT": {
-      "avg_volume": 61771,
+      "avg_volume": 61853,
       "gaps": [
         {
           "gap_date": "2026-10-22",
@@ -1447,16 +1031,10 @@
           "gap_size_pct": 1.03
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 871.9500122070312,
-        "low": 841.0499877929688,
-        "close": 849.35,
-        "volume": 31327
-      }
+      "latest_candle": null
     },
     "HLEGLAS": {
-      "avg_volume": 143051,
+      "avg_volume": 140904,
       "gaps": [
         {
           "gap_date": "2025-11-11",
@@ -1466,16 +1044,10 @@
           "gap_size_pct": 4.96
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 400.8999938964844,
-        "low": 387.6000061035156,
-        "close": 392.1,
-        "volume": 59470
-      }
+      "latest_candle": null
     },
     "HPL": {
-      "avg_volume": 139418,
+      "avg_volume": 139343,
       "gaps": [
         {
           "gap_date": "2025-08-14",
@@ -1492,16 +1064,10 @@
           "gap_size_pct": 1.52
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 246.3000030517578,
-        "low": 240.0,
-        "close": 242.7,
-        "volume": 70153
-      }
+      "latest_candle": null
     },
     "IDBI": {
-      "avg_volume": 4577958,
+      "avg_volume": 4390660,
       "gaps": [
         {
           "gap_date": "2026-03-09",
@@ -1511,16 +1077,10 @@
           "gap_size_pct": 2.23
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 77.98999786376953,
-        "low": 77.06999969482422,
-        "close": 77.18,
-        "volume": 2236489
-      }
+      "latest_candle": null
     },
     "IEX": {
-      "avg_volume": 5822741,
+      "avg_volume": 5857088,
       "gaps": [
         {
           "gap_date": "2025-07-24",
@@ -1530,16 +1090,10 @@
           "gap_size_pct": 9.38
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 112.25,
-        "low": 108.5,
-        "close": 109.32,
-        "volume": 4409051
-      }
+      "latest_candle": null
     },
     "IKS": {
-      "avg_volume": 128470,
+      "avg_volume": 145530,
       "gaps": [
         {
           "gap_date": "2026-11-06",
@@ -1549,16 +1103,10 @@
           "gap_size_pct": 1.38
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1632.0,
-        "low": 1590.0,
-        "close": 1618.8,
-        "volume": 397101
-      }
+      "latest_candle": null
     },
     "IMAGICAA": {
-      "avg_volume": 439909,
+      "avg_volume": 333335,
       "gaps": [
         {
           "gap_date": "2025-08-11",
@@ -1568,16 +1116,10 @@
           "gap_size_pct": 1.1
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 39.4900016784668,
-        "low": 38.04999923706055,
-        "close": 38.33,
-        "volume": 322494
-      }
+      "latest_candle": null
     },
     "INA": {
-      "avg_volume": 476789,
+      "avg_volume": 462573,
       "gaps": [
         {
           "gap_date": "2026-08-13",
@@ -1587,16 +1129,10 @@
           "gap_size_pct": 1.42
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 69.69999694824219,
-        "low": 67.80000305175781,
-        "close": 69.2,
-        "volume": 220717
-      }
+      "latest_candle": null
     },
     "INDIASHLTR": {
-      "avg_volume": 85133,
+      "avg_volume": 86292,
       "gaps": [
         {
           "gap_date": "2026-08-07",
@@ -1606,16 +1142,10 @@
           "gap_size_pct": 1.39
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 654.4500122070312,
-        "low": 622.25,
-        "close": 647.25,
-        "volume": 53143
-      }
+      "latest_candle": null
     },
     "INDUSINDBK": {
-      "avg_volume": 4125356,
+      "avg_volume": 4225832,
       "gaps": [
         {
           "gap_date": "2026-07-23",
@@ -1625,16 +1155,10 @@
           "gap_size_pct": 1.27
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 969.0,
-        "low": 940.5499877929688,
-        "close": 950.0,
-        "volume": 3967909
-      }
+      "latest_candle": null
     },
     "INFY": {
-      "avg_volume": 10728844,
+      "avg_volume": 11058745,
       "gaps": [
         {
           "gap_date": "2026-02-04",
@@ -1651,16 +1175,10 @@
           "gap_size_pct": 2.27
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1194.699951171875,
-        "low": 1153.5,
-        "close": 1184.4,
-        "volume": 20633680
-      }
+      "latest_candle": null
     },
     "INNOVACAP": {
-      "avg_volume": 87138,
+      "avg_volume": 88307,
       "gaps": [
         {
           "gap_date": "2026-11-16",
@@ -1670,16 +1188,10 @@
           "gap_size_pct": 2.09
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 994.7000122070312,
-        "low": 960.0,
-        "close": 979.0,
-        "volume": 68353
-      }
+      "latest_candle": null
     },
     "IOC": {
-      "avg_volume": 14009344,
+      "avg_volume": 14272284,
       "gaps": [
         {
           "gap_date": "2026-03-02",
@@ -1689,16 +1201,10 @@
           "gap_size_pct": 1.81
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 144.89999389648438,
-        "low": 142.91000366210938,
-        "close": 142.91,
-        "volume": 13045988
-      }
+      "latest_candle": null
     },
     "IONEXCHANG": {
-      "avg_volume": 439009,
+      "avg_volume": 573666,
       "gaps": [
         {
           "gap_date": "2025-07-23",
@@ -1708,16 +1214,10 @@
           "gap_size_pct": 1.57
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 280.54998779296875,
-        "low": 258.04998779296875,
-        "close": 271.55,
-        "volume": 2950681
-      }
+      "latest_candle": null
     },
     "IREDA": {
-      "avg_volume": 17955260,
+      "avg_volume": 18243305,
       "gaps": [
         {
           "gap_date": "2025-07-11",
@@ -1727,16 +1227,10 @@
           "gap_size_pct": 2.07
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 130.0,
-        "low": 123.30000305175781,
-        "close": 128.21,
-        "volume": 8577858
-      }
+      "latest_candle": null
     },
     "IRFC": {
-      "avg_volume": 15143005,
+      "avg_volume": 15138056,
       "gaps": [
         {
           "gap_date": "2026-06-24",
@@ -1746,16 +1240,10 @@
           "gap_size_pct": 3.51
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 82.98999786376953,
-        "low": 81.69999694824219,
-        "close": 82.88,
-        "volume": 7600477
-      }
+      "latest_candle": null
     },
     "IXIGO": {
-      "avg_volume": 2110976,
+      "avg_volume": 2104346,
       "gaps": [
         {
           "gap_date": "2025-10-30",
@@ -1765,16 +1253,10 @@
           "gap_size_pct": 9.65
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 170.3800048828125,
-        "low": 165.3699951171875,
-        "close": 166.43,
-        "volume": 459454
-      }
+      "latest_candle": null
     },
     "IZMO": {
-      "avg_volume": 310479,
+      "avg_volume": 334870,
       "gaps": [
         {
           "gap_date": "2025-09-30",
@@ -1791,16 +1273,10 @@
           "gap_size_pct": 1.59
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 833.9500122070312,
-        "low": 735.3499755859375,
-        "close": 803.15,
-        "volume": 541747
-      }
+      "latest_candle": null
     },
     "JAICORPLTD": {
-      "avg_volume": 456982,
+      "avg_volume": 433453,
       "gaps": [
         {
           "gap_date": "2025-01-02",
@@ -1817,16 +1293,10 @@
           "gap_size_pct": 3.93
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 87.94000244140625,
-        "low": 86.37999725341797,
-        "close": 86.79,
-        "volume": 274350
-      }
+      "latest_candle": null
     },
     "JAYBARMARU": {
-      "avg_volume": 1185010,
+      "avg_volume": 1210756,
       "gaps": [
         {
           "gap_date": "2026-08-05",
@@ -1850,16 +1320,10 @@
           "gap_size_pct": 1.81
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 131.47000122070312,
-        "low": 126.0999984741211,
-        "close": 128.74,
-        "volume": 739795
-      }
+      "latest_candle": null
     },
     "JINDALPOLY": {
-      "avg_volume": 36440,
+      "avg_volume": 35880,
       "gaps": [
         {
           "gap_date": "2026-03-23",
@@ -1869,16 +1333,10 @@
           "gap_size_pct": 5.0
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 630.9500122070312,
-        "low": 616.8499755859375,
-        "close": 625.95,
-        "volume": 13195
-      }
+      "latest_candle": null
     },
     "JINDALSAW": {
-      "avg_volume": 1003841,
+      "avg_volume": 1028365,
       "gaps": [
         {
           "gap_date": "2026-10-22",
@@ -1888,16 +1346,10 @@
           "gap_size_pct": 1.11
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 241.6999969482422,
-        "low": 234.17999267578125,
-        "close": 240.01,
-        "volume": 1309781
-      }
+      "latest_candle": null
     },
     "JKLAKSHMI": {
-      "avg_volume": 195513,
+      "avg_volume": 193523,
       "gaps": [
         {
           "gap_date": "2026-03-02",
@@ -1907,16 +1359,10 @@
           "gap_size_pct": 1.08
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 532.0999755859375,
-        "low": 523.1500244140625,
-        "close": 530.5,
-        "volume": 72711
-      }
+      "latest_candle": null
     },
     "JKTYRE": {
-      "avg_volume": 706226,
+      "avg_volume": 731753,
       "gaps": [
         {
           "gap_date": "2026-03-02",
@@ -1926,16 +1372,10 @@
           "gap_size_pct": 1.75
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 375.6000061035156,
-        "low": 366.6499938964844,
-        "close": 370.7,
-        "volume": 798951
-      }
+      "latest_candle": null
     },
     "JSLL": {
-      "avg_volume": 2444717,
+      "avg_volume": 2465967,
       "gaps": [
         {
           "gap_date": "2026-08-10",
@@ -1945,16 +1385,10 @@
           "gap_size_pct": 5.13
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 336.95001220703125,
-        "low": 325.1000061035156,
-        "close": 332.3,
-        "volume": 746555
-      }
+      "latest_candle": null
     },
     "JSWENERGY": {
-      "avg_volume": 2512031,
+      "avg_volume": 1922332,
       "gaps": [
         {
           "gap_date": "2025-01-06",
@@ -1964,16 +1398,10 @@
           "gap_size_pct": 1.16
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 495.0,
-        "low": 478.20001220703125,
-        "close": 478.2,
-        "volume": 3098386
-      }
+      "latest_candle": null
     },
     "JYOTHYLAB": {
-      "avg_volume": 662112,
+      "avg_volume": 670057,
       "gaps": [
         {
           "gap_date": "2026-05-11",
@@ -1983,16 +1411,10 @@
           "gap_size_pct": 1.65
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 200.00999450683594,
-        "low": 194.47999572753906,
-        "close": 198.02,
-        "volume": 336938
-      }
+      "latest_candle": null
     },
     "KALAMANDIR": {
-      "avg_volume": 3002524,
+      "avg_volume": 3018330,
       "gaps": [
         {
           "gap_date": "2026-01-05",
@@ -2002,16 +1424,10 @@
           "gap_size_pct": 3.56
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 97.19000244140625,
-        "low": 92.76000213623047,
-        "close": 93.63,
-        "volume": 710094
-      }
+      "latest_candle": null
     },
     "KAYNES": {
-      "avg_volume": 1411061,
+      "avg_volume": 1404041,
       "gaps": [
         {
           "gap_date": "2026-11-16",
@@ -2021,16 +1437,10 @@
           "gap_size_pct": 9.16
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 2760.10009765625,
-        "low": 2717.300048828125,
-        "close": 2736.5,
-        "volume": 505914
-      }
+      "latest_candle": null
     },
     "KEC": {
-      "avg_volume": 2781958,
+      "avg_volume": 3575710,
       "gaps": [
         {
           "gap_date": "2026-08-11",
@@ -2040,16 +1450,10 @@
           "gap_size_pct": 1.33
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 310.0,
-        "low": 291.1000061035156,
-        "close": 295.6,
-        "volume": 17112538
-      }
+      "latest_candle": null
     },
     "KEI": {
-      "avg_volume": 487856,
+      "avg_volume": 481039,
       "gaps": [
         {
           "gap_date": "2026-09-04",
@@ -2059,16 +1463,10 @@
           "gap_size_pct": 2.77
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 3793.10009765625,
-        "low": 3740.0,
-        "close": 3770.0,
-        "volume": 459764
-      }
+      "latest_candle": null
     },
     "KIOCL": {
-      "avg_volume": 36618,
+      "avg_volume": 42745,
       "gaps": [
         {
           "gap_date": "2025-10-08",
@@ -2078,16 +1476,10 @@
           "gap_size_pct": 1.69
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 330.5,
-        "low": 313.79998779296875,
-        "close": 321.65,
-        "volume": 143787
-      }
+      "latest_candle": null
     },
     "KITEX": {
-      "avg_volume": 1948506,
+      "avg_volume": 3421873,
       "gaps": [
         {
           "gap_date": "2026-02-10",
@@ -2097,16 +1489,10 @@
           "gap_size_pct": 1.47
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 153.5800018310547,
-        "low": 129.11000061035156,
-        "close": 153.58,
-        "volume": 29771341
-      }
+      "latest_candle": null
     },
     "KRN": {
-      "avg_volume": 499546,
+      "avg_volume": 464436,
       "gaps": [
         {
           "gap_date": "2026-11-02",
@@ -2123,16 +1509,10 @@
           "gap_size_pct": 2.96
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1007.7000122070312,
-        "low": 968.0999755859375,
-        "close": 971.0,
-        "volume": 160038
-      }
+      "latest_candle": null
     },
     "LCCPROJECT": {
-      "avg_volume": 196675,
+      "avg_volume": 222852,
       "gaps": [
         {
           "gap_date": "2026-09-18",
@@ -2142,16 +1522,10 @@
           "gap_size_pct": 3.76
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 136.8000030517578,
-        "low": 121.9000015258789,
-        "close": 123.12,
-        "volume": 679476
-      }
+      "latest_candle": null
     },
     "LINCOLN": {
-      "avg_volume": 43576,
+      "avg_volume": 20378,
       "gaps": [
         {
           "gap_date": "2026-05-29",
@@ -2161,16 +1535,10 @@
           "gap_size_pct": 5.48
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 513.9500122070312,
-        "low": 503.25,
-        "close": 508.85,
-        "volume": 18503
-      }
+      "latest_candle": null
     },
     "LODHA": {
-      "avg_volume": 1657386,
+      "avg_volume": 1760906,
       "gaps": [
         {
           "gap_date": "2025-07-23",
@@ -2180,16 +1548,10 @@
           "gap_size_pct": 2.09
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1308.0,
-        "low": 1259.699951171875,
-        "close": 1291.8,
-        "volume": 3448822
-      }
+      "latest_candle": null
     },
     "LTM": {
-      "avg_volume": 308289,
+      "avg_volume": 311533,
       "gaps": [
         {
           "gap_date": "2026-02-04",
@@ -2199,16 +1561,10 @@
           "gap_size_pct": 3.59
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 4397.0,
-        "low": 4275.89990234375,
-        "close": 4379.0,
-        "volume": 336813
-      }
+      "latest_candle": null
     },
     "M&MFIN": {
-      "avg_volume": 3837993,
+      "avg_volume": 3752779,
       "gaps": [
         {
           "gap_date": "2026-09-24",
@@ -2218,16 +1574,10 @@
           "gap_size_pct": 1.29
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 289.5,
-        "low": 281.0,
-        "close": 288.3,
-        "volume": 2575449
-      }
+      "latest_candle": null
     },
     "MAHLOG": {
-      "avg_volume": 347034,
+      "avg_volume": 341746,
       "gaps": [
         {
           "gap_date": "2026-11-16",
@@ -2237,16 +1587,10 @@
           "gap_size_pct": 2.81
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 364.70001220703125,
-        "low": 355.70001220703125,
-        "close": 356.95,
-        "volume": 159455
-      }
+      "latest_candle": null
     },
     "MANAPPURAM": {
-      "avg_volume": 8146565,
+      "avg_volume": 8477777,
       "gaps": [
         {
           "gap_date": "2026-11-18",
@@ -2256,16 +1600,10 @@
           "gap_size_pct": 1.19
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 281.25,
-        "low": 265.0,
-        "close": 265.0,
-        "volume": 11441374
-      }
+      "latest_candle": null
     },
     "MAZDOCK": {
-      "avg_volume": 817382,
+      "avg_volume": 842496,
       "gaps": [
         {
           "gap_date": "2025-05-30",
@@ -2273,25 +1611,12 @@
           "gap_bottom": 3555.07,
           "gap_candle_high": 3555.07,
           "gap_size_pct": 2.36
-        },
-        {
-          "gap_date": "2026-10-22",
-          "gap_top": 1976.49,
-          "gap_bottom": 1939.4,
-          "gap_candle_high": 1939.4,
-          "gap_size_pct": 1.88
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1959.9000244140625,
-        "low": 1887.0999755859375,
-        "close": 1930.0,
-        "volume": 1647776
-      }
+      "latest_candle": null
     },
     "MEDIASSIST": {
-      "avg_volume": 743239,
+      "avg_volume": 739901,
       "gaps": [
         {
           "gap_date": "2025-11-06",
@@ -2301,16 +1626,10 @@
           "gap_size_pct": 3.76
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 278.6000061035156,
-        "low": 274.45001220703125,
-        "close": 275.85,
-        "volume": 117915
-      }
+      "latest_candle": null
     },
     "MEDPLUS": {
-      "avg_volume": 241538,
+      "avg_volume": 253591,
       "gaps": [
         {
           "gap_date": "2026-07-22",
@@ -2320,16 +1639,10 @@
           "gap_size_pct": 4.67
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 625.9000244140625,
-        "low": 606.0999755859375,
-        "close": 614.3,
-        "volume": 383283
-      }
+      "latest_candle": null
     },
     "MICEL": {
-      "avg_volume": 536979,
+      "avg_volume": 539592,
       "gaps": [
         {
           "gap_date": "2026-05-12",
@@ -2339,16 +1652,10 @@
           "gap_size_pct": 3.0
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 36.470001220703125,
-        "low": 34.70000076293945,
-        "close": 35.41,
-        "volume": 386235
-      }
+      "latest_candle": null
     },
     "MOIL": {
-      "avg_volume": 608282,
+      "avg_volume": 609242,
       "gaps": [
         {
           "gap_date": "2026-04-30",
@@ -2358,16 +1665,10 @@
           "gap_size_pct": 1.03
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 225.0,
-        "low": 219.0,
-        "close": 220.31,
-        "volume": 348477
-      }
+      "latest_candle": null
     },
     "MTARTECH": {
-      "avg_volume": 273533,
+      "avg_volume": 268971,
       "gaps": [
         {
           "gap_date": "2026-10-15",
@@ -2377,16 +1678,10 @@
           "gap_size_pct": 1.27
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 5985.0,
-        "low": 5835.0,
-        "close": 5873.0,
-        "volume": 132158
-      }
+      "latest_candle": null
     },
     "MUTHOOTFIN": {
-      "avg_volume": 1233326,
+      "avg_volume": 1281435,
       "gaps": [
         {
           "gap_date": "2026-11-18",
@@ -2396,16 +1691,10 @@
           "gap_size_pct": 1.39
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 2652.89990234375,
-        "low": 2527.39990234375,
-        "close": 2536.0,
-        "volume": 1636645
-      }
+      "latest_candle": null
     },
     "NATIONALUM": {
-      "avg_volume": 6939349,
+      "avg_volume": 7256527,
       "gaps": [
         {
           "gap_date": "2026-09-11",
@@ -2415,16 +1704,10 @@
           "gap_size_pct": 1.63
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 313.25,
-        "low": 300.54998779296875,
-        "close": 313.25,
-        "volume": 9085159
-      }
+      "latest_candle": null
     },
     "NIBE": {
-      "avg_volume": 65332,
+      "avg_volume": 65535,
       "gaps": [
         {
           "gap_date": "2026-11-16",
@@ -2434,16 +1717,10 @@
           "gap_size_pct": 3.27
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1140.9000244140625,
-        "low": 1104.4000244140625,
-        "close": 1114.2,
-        "volume": 43132
-      }
+      "latest_candle": null
     },
     "NLCINDIA": {
-      "avg_volume": 2497263,
+      "avg_volume": 2502521,
       "gaps": [
         {
           "gap_date": "2026-08-10",
@@ -2453,16 +1730,10 @@
           "gap_size_pct": 3.22
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 238.39999389648438,
-        "low": 231.35000610351562,
-        "close": 234.17,
-        "volume": 1532786
-      }
+      "latest_candle": null
     },
     "NOCIL": {
-      "avg_volume": 629615,
+      "avg_volume": 627992,
       "gaps": [
         {
           "gap_date": "2025-02-07",
@@ -2472,16 +1743,10 @@
           "gap_size_pct": 3.44
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 141.9499969482422,
-        "low": 137.35000610351562,
-        "close": 140.11,
-        "volume": 380303
-      }
+      "latest_candle": null
     },
     "NSIL": {
-      "avg_volume": 1486,
+      "avg_volume": 3100,
       "gaps": [
         {
           "gap_date": "2025-10-30",
@@ -2498,16 +1763,10 @@
           "gap_size_pct": 1.1
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 5380.0,
-        "low": 4820.10009765625,
-        "close": 5189.9,
-        "volume": 36623
-      }
+      "latest_candle": null
     },
     "ONIXSOLAR": {
-      "avg_volume": 134135,
+      "avg_volume": 145746,
       "gaps": [
         {
           "gap_date": "2026-09-16",
@@ -2524,16 +1783,10 @@
           "gap_size_pct": 1.51
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 307.1499938964844,
-        "low": 286.75,
-        "close": 294.9,
-        "volume": 247602
-      }
+      "latest_candle": null
     },
     "ORIENTCEM": {
-      "avg_volume": 295337,
+      "avg_volume": 287020,
       "gaps": [
         {
           "gap_date": "2025-06-09",
@@ -2550,16 +1803,10 @@
           "gap_size_pct": 5.13
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 127.7300033569336,
-        "low": 125.01000213623047,
-        "close": 126.22,
-        "volume": 199973
-      }
+      "latest_candle": null
     },
     "OSWALPUMPS": {
-      "avg_volume": 500295,
+      "avg_volume": 485630,
       "gaps": [
         {
           "gap_date": "2026-08-10",
@@ -2576,16 +1823,10 @@
           "gap_size_pct": 2.08
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 219.49000549316406,
-        "low": 216.3000030517578,
-        "close": 216.89,
-        "volume": 143448
-      }
+      "latest_candle": null
     },
     "PASHUPATI": {
-      "avg_volume": 8170974,
+      "avg_volume": 8234113,
       "gaps": [
         {
           "gap_date": "2026-11-05",
@@ -2616,35 +1857,10 @@
           "gap_size_pct": 4.99
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 34.61000061035156,
-        "low": 34.0,
-        "close": 34.6,
-        "volume": 16697745
-      }
-    },
-    "PAYTM": {
-      "avg_volume": 4270702,
-      "gaps": [
-        {
-          "gap_date": "2026-11-19",
-          "gap_top": 1879.1,
-          "gap_bottom": 1808.9,
-          "gap_candle_high": 1808.9,
-          "gap_size_pct": 3.74
-        }
-      ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1838.699951171875,
-        "low": 1748.0999755859375,
-        "close": 1838.7,
-        "volume": 5655312
-      }
+      "latest_candle": null
     },
     "PENIND": {
-      "avg_volume": 394824,
+      "avg_volume": 409837,
       "gaps": [
         {
           "gap_date": "2025-11-10",
@@ -2654,16 +1870,10 @@
           "gap_size_pct": 1.93
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 171.5,
-        "low": 164.19000244140625,
-        "close": 168.91,
-        "volume": 488130
-      }
+      "latest_candle": null
     },
     "PICCADIL": {
-      "avg_volume": 195737,
+      "avg_volume": 193274,
       "gaps": [
         {
           "gap_date": "2026-08-12",
@@ -2680,16 +1890,10 @@
           "gap_size_pct": 3.23
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 524.75,
-        "low": 515.0,
-        "close": 515.45,
-        "volume": 74514
-      }
+      "latest_candle": null
     },
     "PIIND": {
-      "avg_volume": 1179269,
+      "avg_volume": 1665336,
       "gaps": [
         {
           "gap_date": "2026-05-20",
@@ -2706,16 +1910,10 @@
           "gap_size_pct": 3.37
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1661.199951171875,
-        "low": 1590.4000244140625,
-        "close": 1629.0,
-        "volume": 9797126
-      }
+      "latest_candle": null
     },
     "POCL": {
-      "avg_volume": 517462,
+      "avg_volume": 529683,
       "gaps": [
         {
           "gap_date": "2026-11-13",
@@ -2725,16 +1923,10 @@
           "gap_size_pct": 2.01
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 375.0,
-        "low": 357.29998779296875,
-        "close": 368.65,
-        "volume": 747852
-      }
+      "latest_candle": null
     },
     "POKARNA": {
-      "avg_volume": 247894,
+      "avg_volume": 254230,
       "gaps": [
         {
           "gap_date": "2025-04-03",
@@ -2744,16 +1936,10 @@
           "gap_size_pct": 1.69
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 687.7000122070312,
-        "low": 648.0999755859375,
-        "close": 662.55,
-        "volume": 153904
-      }
+      "latest_candle": null
     },
     "POLICYBZR": {
-      "avg_volume": 4720112,
+      "avg_volume": 4865794,
       "gaps": [
         {
           "gap_date": "2026-09-24",
@@ -2763,16 +1949,10 @@
           "gap_size_pct": 5.32
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1193.0,
-        "low": 1146.0,
-        "close": 1150.0,
-        "volume": 4163942
-      }
+      "latest_candle": null
     },
     "POLYCAB": {
-      "avg_volume": 451112,
+      "avg_volume": 450864,
       "gaps": [
         {
           "gap_date": "2026-09-04",
@@ -2782,16 +1962,10 @@
           "gap_size_pct": 3.27
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 7591.0,
-        "low": 7466.0,
-        "close": 7591.0,
-        "volume": 320371
-      }
+      "latest_candle": null
     },
     "PRAJIND": {
-      "avg_volume": 2726895,
+      "avg_volume": 3060106,
       "gaps": [
         {
           "gap_date": "2026-05-29",
@@ -2801,16 +1975,10 @@
           "gap_size_pct": 1.5
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 252.35000610351562,
-        "low": 239.0500030517578,
-        "close": 245.79,
-        "volume": 7248281
-      }
+      "latest_candle": null
     },
     "PRICOLLTD": {
-      "avg_volume": 1115735,
+      "avg_volume": 1128761,
       "gaps": [
         {
           "gap_date": "2026-11-16",
@@ -2820,16 +1988,10 @@
           "gap_size_pct": 2.29
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 621.5,
-        "low": 604.0,
-        "close": 619.75,
-        "volume": 460030
-      }
+      "latest_candle": null
     },
     "PROTEAN": {
-      "avg_volume": 492528,
+      "avg_volume": 470614,
       "gaps": [
         {
           "gap_date": "2025-05-19",
@@ -2846,16 +2008,10 @@
           "gap_size_pct": 4.49
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 713.2000122070312,
-        "low": 694.0,
-        "close": 698.0,
-        "volume": 175863
-      }
+      "latest_candle": null
     },
     "PSB": {
-      "avg_volume": 2424241,
+      "avg_volume": 2401945,
       "gaps": [
         {
           "gap_date": "2025-04-01",
@@ -2865,16 +2021,10 @@
           "gap_size_pct": 13.09
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 21.549999237060547,
-        "low": 21.149999618530273,
-        "close": 21.25,
-        "volume": 967097
-      }
+      "latest_candle": null
     },
     "PVP": {
-      "avg_volume": 573786,
+      "avg_volume": 498190,
       "gaps": [
         {
           "gap_date": "2026-09-25",
@@ -2905,16 +2055,10 @@
           "gap_size_pct": 3.17
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 45.630001068115234,
-        "low": 43.970001220703125,
-        "close": 44.12,
-        "volume": 198014
-      }
+      "latest_candle": null
     },
     "QUADFUTURE": {
-      "avg_volume": 166231,
+      "avg_volume": 163858,
       "gaps": [
         {
           "gap_date": "2025-02-10",
@@ -2924,16 +2068,10 @@
           "gap_size_pct": 1.32
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 419.5,
-        "low": 403.6499938964844,
-        "close": 406.9,
-        "volume": 132901
-      }
+      "latest_candle": null
     },
     "RAMCOSYS": {
-      "avg_volume": 74297,
+      "avg_volume": 76291,
       "gaps": [
         {
           "gap_date": "2026-07-24",
@@ -2950,16 +2088,10 @@
           "gap_size_pct": 2.06
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 590.2000122070312,
-        "low": 564.0499877929688,
-        "close": 566.3,
-        "volume": 77892
-      }
+      "latest_candle": null
     },
     "RHETAN": {
-      "avg_volume": 3309584,
+      "avg_volume": 3269000,
       "gaps": [
         {
           "gap_date": "2026-09-10",
@@ -3004,16 +2136,10 @@
           "gap_size_pct": 4.95
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 12.800000190734863,
-        "low": 12.5,
-        "close": 12.5,
-        "volume": 2869660
-      }
+      "latest_candle": null
     },
     "RPOWER": {
-      "avg_volume": 28104416,
+      "avg_volume": 20452746,
       "gaps": [
         {
           "gap_date": "2025-07-25",
@@ -3037,16 +2163,10 @@
           "gap_size_pct": 1.35
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 17.299999237060547,
-        "low": 17.0,
-        "close": 17.06,
-        "volume": 8844709
-      }
+      "latest_candle": null
     },
     "RPTECH": {
-      "avg_volume": 485386,
+      "avg_volume": 477733,
       "gaps": [
         {
           "gap_date": "2026-11-06",
@@ -3056,16 +2176,10 @@
           "gap_size_pct": 1.57
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 665.2000122070312,
-        "low": 645.7999877929688,
-        "close": 649.6,
-        "volume": 180371
-      }
+      "latest_candle": null
     },
     "RVNL": {
-      "avg_volume": 9576291,
+      "avg_volume": 9618957,
       "gaps": [
         {
           "gap_date": "2026-05-26",
@@ -3075,16 +2189,10 @@
           "gap_size_pct": 1.88
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 192.6999969482422,
-        "low": 189.72000122070312,
-        "close": 190.4,
-        "volume": 3777425
-      }
+      "latest_candle": null
     },
     "SANOFI": {
-      "avg_volume": 36538,
+      "avg_volume": 33177,
       "gaps": [
         {
           "gap_date": "2026-03-02",
@@ -3094,16 +2202,10 @@
           "gap_size_pct": 1.42
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 3295.0,
-        "low": 3211.699951171875,
-        "close": 3255.5,
-        "volume": 29011
-      }
+      "latest_candle": null
     },
     "SAREGAMA": {
-      "avg_volume": 2341101,
+      "avg_volume": 2335736,
       "gaps": [
         {
           "gap_date": "2026-11-25",
@@ -3113,16 +2215,10 @@
           "gap_size_pct": 1.36
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 624.4000244140625,
-        "low": 600.0,
-        "close": 604.4,
-        "volume": 489756
-      }
+      "latest_candle": null
     },
     "SDBL": {
-      "avg_volume": 624159,
+      "avg_volume": 617379,
       "gaps": [
         {
           "gap_date": "2025-11-14",
@@ -3132,16 +2228,10 @@
           "gap_size_pct": 1.97
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 74.9800033569336,
-        "low": 73.9000015258789,
-        "close": 74.08,
-        "volume": 183986
-      }
+      "latest_candle": null
     },
     "SENCO": {
-      "avg_volume": 1537516,
+      "avg_volume": 1665012,
       "gaps": [
         {
           "gap_date": "2026-08-12",
@@ -3151,16 +2241,10 @@
           "gap_size_pct": 4.49
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 300.8999938964844,
-        "low": 291.0,
-        "close": 297.1,
-        "volume": 3444262
-      }
+      "latest_candle": null
     },
     "SETL": {
-      "avg_volume": 580882,
+      "avg_volume": 529485,
       "gaps": [
         {
           "gap_date": "2026-11-06",
@@ -3170,16 +2254,10 @@
           "gap_size_pct": 3.13
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 377.1000061035156,
-        "low": 365.5,
-        "close": 377.1,
-        "volume": 214449
-      }
+      "latest_candle": null
     },
     "SGFIN": {
-      "avg_volume": 1355418,
+      "avg_volume": 1301767,
       "gaps": [
         {
           "gap_date": "2026-11-25",
@@ -3189,35 +2267,10 @@
           "gap_size_pct": 3.3
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 666.0,
-        "low": 618.7999877929688,
-        "close": 625.0,
-        "volume": 1083500
-      }
-    },
-    "SGMART": {
-      "avg_volume": 3158146,
-      "gaps": [
-        {
-          "gap_date": "2026-11-25",
-          "gap_top": 1023.2,
-          "gap_bottom": 948.7,
-          "gap_candle_high": 948.7,
-          "gap_size_pct": 7.28
-        }
-      ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 964.9000244140625,
-        "low": 870.1500244140625,
-        "close": 882.15,
-        "volume": 5345423
-      }
+      "latest_candle": null
     },
     "SHAKTIPUMP": {
-      "avg_volume": 1170558,
+      "avg_volume": 1229567,
       "gaps": [
         {
           "gap_date": "2025-01-27",
@@ -3227,16 +2280,10 @@
           "gap_size_pct": 1.27
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 355.0,
-        "low": 336.8500061035156,
-        "close": 346.15,
-        "volume": 2072804
-      }
+      "latest_candle": null
     },
     "SHANTIGEAR": {
-      "avg_volume": 18120,
+      "avg_volume": 18305,
       "gaps": [
         {
           "gap_date": "2026-09-29",
@@ -3246,35 +2293,10 @@
           "gap_size_pct": 1.3
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 501.79998779296875,
-        "low": 480.1000061035156,
-        "close": 482.95,
-        "volume": 16369
-      }
-    },
-    "SHARDAMOTR": {
-      "avg_volume": 384742,
-      "gaps": [
-        {
-          "gap_date": "2025-11-12",
-          "gap_top": 1083.16,
-          "gap_bottom": 1049.29,
-          "gap_candle_high": 1049.29,
-          "gap_size_pct": 3.13
-        }
-      ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1058.949951171875,
-        "low": 1003.0,
-        "close": 1055.15,
-        "volume": 267244
-      }
+      "latest_candle": null
     },
     "SHK": {
-      "avg_volume": 264976,
+      "avg_volume": 300533,
       "gaps": [
         {
           "gap_date": "2025-11-10",
@@ -3284,16 +2306,10 @@
           "gap_size_pct": 1.96
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 135.63999938964844,
-        "low": 126.19999694824219,
-        "close": 134.94,
-        "volume": 840843
-      }
+      "latest_candle": null
     },
     "SIYSIL": {
-      "avg_volume": 48766,
+      "avg_volume": 46692,
       "gaps": [
         {
           "gap_date": "2025-01-27",
@@ -3303,16 +2319,10 @@
           "gap_size_pct": 3.91
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 542.0,
-        "low": 524.0,
-        "close": 530.45,
-        "volume": 41471
-      }
+      "latest_candle": null
     },
     "SKFINDIA": {
-      "avg_volume": 34436,
+      "avg_volume": 36130,
       "gaps": [
         {
           "gap_date": "2025-10-15",
@@ -3322,16 +2332,10 @@
           "gap_size_pct": 52.5
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1455.300048828125,
-        "low": 1416.0,
-        "close": 1424.9,
-        "volume": 51276
-      }
+      "latest_candle": null
     },
     "SMLMAH": {
-      "avg_volume": 65400,
+      "avg_volume": 64697,
       "gaps": [
         {
           "gap_date": "2026-10-21",
@@ -3341,16 +2345,10 @@
           "gap_size_pct": 5.31
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 4847.0,
-        "low": 4666.0,
-        "close": 4696.0,
-        "volume": 35244
-      }
+      "latest_candle": null
     },
     "SPECTRUM": {
-      "avg_volume": 16653,
+      "avg_volume": 16878,
       "gaps": [
         {
           "gap_date": "2026-11-25",
@@ -3360,16 +2358,10 @@
           "gap_size_pct": 1.3
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 3868.89990234375,
-        "low": 3591.10009765625,
-        "close": 3866.1,
-        "volume": 24591
-      }
+      "latest_candle": null
     },
     "STALLION": {
-      "avg_volume": 378714,
+      "avg_volume": 388929,
       "gaps": [
         {
           "gap_date": "2025-10-20",
@@ -3407,16 +2399,10 @@
           "gap_size_pct": 4.99
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 178.22999572753906,
-        "low": 167.52000427246094,
-        "close": 168.96,
-        "volume": 373167
-      }
+      "latest_candle": null
     },
     "SUBROS": {
-      "avg_volume": 431241,
+      "avg_volume": 438751,
       "gaps": [
         {
           "gap_date": "2025-11-11",
@@ -3426,16 +2412,10 @@
           "gap_size_pct": 2.71
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 669.0,
-        "low": 641.4000244140625,
-        "close": 657.5,
-        "volume": 261596
-      }
+      "latest_candle": null
     },
     "SULA": {
-      "avg_volume": 256470,
+      "avg_volume": 252283,
       "gaps": [
         {
           "gap_date": "2025-02-06",
@@ -3452,16 +2432,10 @@
           "gap_size_pct": 1.99
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 136.19000244140625,
-        "low": 134.16000366210938,
-        "close": 134.63,
-        "volume": 92675
-      }
+      "latest_candle": null
     },
     "SWSOLAR": {
-      "avg_volume": 1704132,
+      "avg_volume": 1733760,
       "gaps": [
         {
           "gap_date": "2025-01-20",
@@ -3471,16 +2445,10 @@
           "gap_size_pct": 1.74
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 173.0399932861328,
-        "low": 162.80999755859375,
-        "close": 165.25,
-        "volume": 1347153
-      }
+      "latest_candle": null
     },
     "TCS": {
-      "avg_volume": 3640392,
+      "avg_volume": 3735557,
       "gaps": [
         {
           "gap_date": "2026-02-04",
@@ -3490,16 +2458,10 @@
           "gap_size_pct": 2.08
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 2627.5,
-        "low": 2539.39990234375,
-        "close": 2600.2,
-        "volume": 5330436
-      }
+      "latest_candle": null
     },
     "TECHNOE": {
-      "avg_volume": 275381,
+      "avg_volume": 271172,
       "gaps": [
         {
           "gap_date": "2026-05-26",
@@ -3509,16 +2471,10 @@
           "gap_size_pct": 5.66
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 912.5,
-        "low": 892.0,
-        "close": 895.05,
-        "volume": 94911
-      }
+      "latest_candle": null
     },
     "TEJASNET": {
-      "avg_volume": 833511,
+      "avg_volume": 837996,
       "gaps": [
         {
           "gap_date": "2025-01-24",
@@ -3549,16 +2505,10 @@
           "gap_size_pct": 2.91
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 411.0,
-        "low": 398.25,
-        "close": 400.8,
-        "volume": 802926
-      }
+      "latest_candle": null
     },
     "TEXINFRA": {
-      "avg_volume": 737154,
+      "avg_volume": 739608,
       "gaps": [
         {
           "gap_date": "2024-12-19",
@@ -3568,16 +2518,10 @@
           "gap_size_pct": 1.05
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 127.69999694824219,
-        "low": 124.01000213623047,
-        "close": 124.7,
-        "volume": 109510
-      }
+      "latest_candle": null
     },
     "THANGAMAYL": {
-      "avg_volume": 92249,
+      "avg_volume": 94638,
       "gaps": [
         {
           "gap_date": "2026-07-30",
@@ -3587,16 +2531,10 @@
           "gap_size_pct": 5.15
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 3981.0,
-        "low": 3763.5,
-        "close": 3786.1,
-        "volume": 85410
-      }
+      "latest_candle": null
     },
     "THERMAX": {
-      "avg_volume": 371352,
+      "avg_volume": 369334,
       "gaps": [
         {
           "gap_date": "2026-11-06",
@@ -3606,16 +2544,10 @@
           "gap_size_pct": 7.56
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 2756.0,
-        "low": 2715.0,
-        "close": 2741.8,
-        "volume": 161472
-      }
+      "latest_candle": null
     },
     "TMPV": {
-      "avg_volume": 11956435,
+      "avg_volume": 12344450,
       "gaps": [
         {
           "gap_date": "2025-10-14",
@@ -3639,16 +2571,10 @@
           "gap_size_pct": 4.98
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 264.1499938964844,
-        "low": 258.79998779296875,
-        "close": 260.85,
-        "volume": 12533641
-      }
+      "latest_candle": null
     },
     "TORNTPOWER": {
-      "avg_volume": 267118,
+      "avg_volume": 273555,
       "gaps": [
         {
           "gap_date": "2026-05-13",
@@ -3658,16 +2584,10 @@
           "gap_size_pct": 1.51
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 1178.0999755859375,
-        "low": 1154.199951171875,
-        "close": 1172.1,
-        "volume": 365576
-      }
+      "latest_candle": null
     },
     "TRENT": {
-      "avg_volume": 1041958,
+      "avg_volume": 1068471,
       "gaps": [
         {
           "gap_date": "2025-07-04",
@@ -3677,16 +2597,10 @@
           "gap_size_pct": 5.82
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 3355.39990234375,
-        "low": 3287.800048828125,
-        "close": 3309.0,
-        "volume": 1290119
-      }
+      "latest_candle": null
     },
     "TRITURBINE": {
-      "avg_volume": 664386,
+      "avg_volume": 658768,
       "gaps": [
         {
           "gap_date": "2026-08-11",
@@ -3696,16 +2610,10 @@
           "gap_size_pct": 3.1
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 463.95001220703125,
-        "low": 456.29998779296875,
-        "close": 458.65,
-        "volume": 288932
-      }
+      "latest_candle": null
     },
     "TRIVENIPT": {
-      "avg_volume": 153462,
+      "avg_volume": 157572,
       "gaps": [
         {
           "gap_date": "2026-10-13",
@@ -3736,16 +2644,10 @@
           "gap_size_pct": 5.0
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 532.0,
-        "low": 507.04998779296875,
-        "close": 515.1,
-        "volume": 452711
-      }
+      "latest_candle": null
     },
     "TTML": {
-      "avg_volume": 21578562,
+      "avg_volume": 21946755,
       "gaps": [
         {
           "gap_date": "2025-06-13",
@@ -3755,16 +2657,10 @@
           "gap_size_pct": 1.02
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 34.040000915527344,
-        "low": 31.950000762939453,
-        "close": 32.23,
-        "volume": 27636788
-      }
+      "latest_candle": null
     },
     "UEL": {
-      "avg_volume": 10526,
+      "avg_volume": 9362,
       "gaps": [
         {
           "gap_date": "2026-08-13",
@@ -3774,16 +2670,10 @@
           "gap_size_pct": 5.0
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 173.99000549316406,
-        "low": 167.88999938964844,
-        "close": 169.43,
-        "volume": 5137
-      }
+      "latest_candle": null
     },
     "UPL": {
-      "avg_volume": 2847145,
+      "avg_volume": 2985349,
       "gaps": [
         {
           "gap_date": "2026-02-23",
@@ -3793,16 +2683,10 @@
           "gap_size_pct": 4.01
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 571.75,
-        "low": 557.1500244140625,
-        "close": 569.05,
-        "volume": 4722851
-      }
+      "latest_candle": null
     },
     "UTIAMC": {
-      "avg_volume": 81901,
+      "avg_volume": 87976,
       "gaps": [
         {
           "gap_date": "2025-10-29",
@@ -3812,16 +2696,10 @@
           "gap_size_pct": 1.42
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 871.5999755859375,
-        "low": 839.0,
-        "close": 843.05,
-        "volume": 172540
-      }
+      "latest_candle": null
     },
     "UTKARSHBNK": {
-      "avg_volume": 6239812,
+      "avg_volume": 6797450,
       "gaps": [
         {
           "gap_date": "2025-11-06",
@@ -3831,16 +2709,10 @@
           "gap_size_pct": 5.1
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 11.079999923706055,
-        "low": 10.6899995803833,
-        "close": 10.73,
-        "volume": 14833858
-      }
+      "latest_candle": null
     },
     "UTLSOLAR": {
-      "avg_volume": 376701,
+      "avg_volume": 402025,
       "gaps": [
         {
           "gap_date": "2026-11-06",
@@ -3850,16 +2722,10 @@
           "gap_size_pct": 2.08
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 296.8500061035156,
-        "low": 286.04998779296875,
-        "close": 296.85,
-        "volume": 681196
-      }
+      "latest_candle": null
     },
     "VAIBHAVGBL": {
-      "avg_volume": 552653,
+      "avg_volume": 337796,
       "gaps": [
         {
           "gap_date": "2024-12-19",
@@ -3876,16 +2742,10 @@
           "gap_size_pct": 1.0
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 161.0,
-        "low": 157.9199981689453,
-        "close": 159.92,
-        "volume": 142486
-      }
+      "latest_candle": null
     },
     "VEDL": {
-      "avg_volume": 11136625,
+      "avg_volume": 11416322,
       "gaps": [
         {
           "gap_date": "2026-06-23",
@@ -3895,16 +2755,10 @@
           "gap_size_pct": 2.09
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 248.8800048828125,
-        "low": 243.17999267578125,
-        "close": 243.18,
-        "volume": 16080439
-      }
+      "latest_candle": null
     },
     "VESUVIUS": {
-      "avg_volume": 1169759,
+      "avg_volume": 1175935,
       "gaps": [
         {
           "gap_date": "2026-05-08",
@@ -3914,16 +2768,10 @@
           "gap_size_pct": 2.42
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 383.6000061035156,
-        "low": 367.95001220703125,
-        "close": 370.55,
-        "volume": 159050
-      }
+      "latest_candle": null
     },
     "VIKRAN": {
-      "avg_volume": 855506,
+      "avg_volume": 2023638,
       "gaps": [
         {
           "gap_date": "2026-02-16",
@@ -3940,13 +2788,7 @@
           "gap_size_pct": 4.72
         }
       ],
-      "latest_candle": {
-        "date": "2026-11-30",
-        "high": 55.599998474121094,
-        "low": 49.81999969482422,
-        "close": 53.91,
-        "volume": 24264017
-      }
+      "latest_candle": null
     }
   }
 }
